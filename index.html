@@ -94,6 +94,8 @@ figcaption{padding:12px 18px;font-weight:700}
 .linhas>div:first-child{border:0}
 .linhas dt{font-weight:700}.linhas dd{margin:0;color:var(--suave)}
 
+.data{font-size:19px;margin:28px 0 12px}
+
 footer{background:#140c23;color:var(--suave);text-align:center;padding:40px 24px;font-size:15px}
 footer b{color:#fff}
 .aviso{position:fixed;left:50%;bottom:24px;transform:translate(-50%,90px);background:#fff;color:#2a1845;font-weight:600;padding:12px 20px;border-radius:12px;transition:transform .2s;visibility:hidden;z-index:30}
@@ -202,7 +204,7 @@ footer b{color:#fff}
    **texto** fica em negrito.
    ============================================================ */
 window.PARADISE = {
-  versao: "21/12/2026",
+  versao: "29/12/2026",
   discord: "https://discord.gg/paradiserlp",
 
   capitulos: [
@@ -226,7 +228,7 @@ window.PARADISE = {
 
   /* ---------------------------------------------------------- */
   { id: "chat", nome: "Chat e convivência", resumo: "Conduta nos chats abertos à comunidade da cidade.", regras: [
-    { id: "chat-condutas", t: "Condutas proibidas no chat geral", s: "Atualizada", k: "spam divulgação xingamento palavrão provocação discord whatsapp farpa", c: [
+    { id: "chat-condutas", t: "Condutas proibidas no chat geral", k: "spam divulgação xingamento palavrão provocação discord whatsapp farpa", c: [
       "O chat geral é destinado a conversas sobre RP, sobre a cidade e sobre sugestões e melhorias. Nos chats abertos à comunidade, **é proibido**:",
       ["fazer qualquer tipo de provocação;",
        "usar xingamentos ou palavras de baixo calão contra outros players;",
@@ -236,7 +238,7 @@ window.PARADISE = {
     { id: "chat-historias", t: "Ações e histórias do RP ficam dentro do RP", k: "discutir ação ocorrência facção", c: [
       "É proibido levar ao chat geral ações, conflitos, cobranças ou histórias vividas no roleplay. O canal não deve ser usado para narrar ou discutir ocorrências do jogo, resolver desavenças ou atacar outra facção, organização ou pessoa.",
       "Reclamações sobre infrações seguem pelo canal oficial de denúncias, com provas."] },
-    { id: "chat-criticas", t: "Críticas, sugestões e bugs", s: "Nova", k: "ticket reclamação bug", c: [
+    { id: "chat-criticas", t: "Críticas, sugestões e bugs", k: "ticket reclamação bug", c: [
       "A Paradise valoriza e está aberta a críticas e sugestões, pois é assim que a cidade evolui. Solicita-se apenas que sejam apresentadas pelo canal correto. No chat público, a crítica se perde entre as mensagens e não chega a quem pode resolver. No ticket, ela é lida, analisada e respondida pela staff.",
       ["**Encontrou um bug?** Relate no canal específico de bugs.",
        "**Quer fazer uma reclamação ou crítica?** Abra um ticket."]] },
@@ -260,14 +262,14 @@ window.PARADISE = {
     { n: "04", t: "Assaltos repetitivos", k: "roubo farm", c: [
       "Assaltos precisam gerar interação e história. Encadear abordagens apenas para retirar recursos, sem desenvolvimento narrativo, caracteriza abuso, mesmo fora das áreas protegidas."],
       ex: "Entrar na cidade apenas para abordar uma vítima após outra e acumular recursos, sem desenvolver histórias, caracteriza abuso." },
-    { n: "05", t: "Assaltos", s: "Atualizada", k: "roubo horário 22h 5h celular comida bebida farm entregador médico emprego safe voz de assalto fuzil revistar", c: [
+    { n: "05", t: "Assaltos", k: "roubo horário 22h 5h celular comida bebida farm entregador médico emprego safe voz de assalto fuzil revistar", c: [
       "Os assaltos são permitidos exclusivamente **das 22h às 5h**, em todo o mapa da cidade (Sul e Norte), com todos os calibres liberados, exceto sniper. Vale o horário da cidade Paradise, e não o de qualquer relógio externo.",
       "**É proibido:**",
       ["assaltar players em serviço de qualquer emprego legal, de entregadores a médicos;",
        "retirar do player revistado celular, comidas, bebidas e itens de farm;",
        "dar voz de assalto em zonas safe: mecânicas, praças, hospital e demais áreas de convivência."]],
       ex: "Um assalto às 23h pode ocorrer no Sul ou no Norte, desde que respeite as demais regras. Às 15h, é proibido em ambas as regiões." },
-    { n: "06", t: "Sequestro e resgate", s: "Atualizada", k: "refém 250 mil dinheiro limpo alta patente líder comando resgate", c: [
+    { n: "06", t: "Sequestro e resgate", k: "refém 250 mil dinheiro limpo alta patente líder comando resgate", c: [
       "O sequestro é permitido contra **qualquer player**, desde que tenha objetivo e narrativa legítimos. Não pode ser usado como mecanismo de farm de dinheiro.",
       "O **pedido de dinheiro pelo resgate** só é permitido quando o sequestrado tem ligação de alta patente na cidade: comandos, líderes de facção e similares. Nesse caso:",
       ["o limite é de **1 (um) sequestro por dia para cada facção**, mesmo trocando os participantes;",
@@ -275,7 +277,7 @@ window.PARADISE = {
        "o sequestrado só pode recusar o valor máximo se não tiver como pagar. Se tiver o valor e recusar, a situação se enquadra na regra de Amor à Vida (Art. 14)."],
       "Os demais players podem ser sequestrados e utilizados como **moeda de negociação** em ações blipadas ou organizadas, conforme o Art. 44, sem pedido de dinheiro."],
       ex: "Um líder de facção pode ser sequestrado com pedido de resgate de até R$ 250.000. Um cidadão comum pode ser refém em uma ação e trocado por uma fuga limpa, mas nunca por dinheiro." },
-    { n: "07", t: "Condições dos sequestros", s: "Atualizada", k: "negociação refém presença", c: [
+    { n: "07", t: "Condições dos sequestros", k: "negociação refém presença", c: [
       "O sequestro exige planejamento, negociação presencial e desenvolvimento narrativo coerente. O representante dos sequestradores e o negociador policial devem estar próximos ao local do refém. Rádio e telefone auxiliam, mas não substituem a presença.",
       "Os criminosos assumem os riscos de confronto, prisão, intervenção e fracasso do acordo. Ter um refém não garante vitória nem benefícios mecânicos automáticos."] },
     { n: "08", t: "Mercado e economia ilegal", k: "preço tabela venda droga", c: [
@@ -291,7 +293,7 @@ window.PARADISE = {
     { n: "09-B", t: "Proibição de recrutamento no aeroporto", k: "recrutar facção", c: [
       "É estritamente proibido realizar recrutamento para facções no aeroporto."],
       pun: "Advertência tanto para a facção quanto para o integrante responsável pelo recrutamento." },
-    { n: "09-C", t: "Invasões de QG e retomada de conflitos", s: "Atualizada", k: "invadir fuzil baú retaliação", c: [
+    { n: "09-C", t: "Invasões de QG e retomada de conflitos", k: "invadir fuzil baú retaliação", c: [
       "Invasões de QG exigem contexto relevante construído dentro do RP e o limite de até duas organizações aliadas, previsto no Art. 02.",
       ["**Invasores:** PT, sub e pistola de rajada, além da sniper na hipótese do Art. 09-D.",
        "**Defensores do QG:** o mesmo armamento e também fuzil."],
@@ -318,11 +320,11 @@ window.PARADISE = {
       "Metagaming é usar no jogo algo conhecido por Discord, mensagens, lives ou outras fontes externas. Seu personagem só pode agir com informações obtidas legitimamente dentro da história.",
       "Enquanto estiver conectado à Paradise, não acompanhe lives de outros jogadores que também estejam na cidade. A proibição vale mesmo que você afirme não ter usado o conteúdo."],
       ex: "Assistir à live de outro participante conectado enquanto joga já é proibido. Usá-la para descobrir a localização dele também caracteriza metagaming." },
-    { n: "14", t: "Amor à vida", s: "Atualizada", k: "medo reagir valor resgate", c: [
+    { n: "14", t: "Amor à vida", k: "medo reagir valor resgate", c: [
       "Demonstre medo e autopreservação diante de risco real. Em clara desvantagem, não reaja como se o personagem fosse invencível. Acordos entre jogadores não autorizam abusos ou vantagem sobre terceiros.",
       "Também se enquadra nesta regra o sequestrado de alta patente que tem o valor do resgate e se recusa a pagar (Art. 06)."],
       ex: "Três pessoas armadas rendem seu personagem desarmado. Tentar socá-las e correr como se não houvesse risco desrespeita a própria vida." },
-    { n: "15", t: "Power Gaming", s: "Atualizada", k: "power game rampa salto escada parede bug fuga", c: [
+    { n: "15", t: "Power Gaming", k: "power game rampa salto escada parede bug fuga", c: [
       "Em fugas, o Power Gaming é **liberado com moderação**: são permitidos rampas, saltos, subir escadas e outras manobras que façam parte de uma fuga.",
       "**É proibido** usar esta regra para fazer coisas impossíveis, que burlem a física do jogo, como subir paredes ou dar mega saltos que atravessem quarteirões. Também não é permitido usar bugs, texturas, animações ou locais inacessíveis para obter vantagem.",
       "Use sempre o bom senso de RP."],
@@ -348,7 +350,7 @@ window.PARADISE = {
     { n: "21", t: "Cop Baiting", k: "provocar polícia", c: [
       "Não cometa infrações ou provoque agentes apenas para fabricar perseguição, abordagem ou tiroteio. A interação com a polícia deve nascer de uma situação coerente do personagem."],
       ex: "Passar várias vezes pela delegacia provocando policiais apenas para conseguir perseguição, sem motivo narrativo, é provocação artificial." },
-    { n: "22", t: "Loot Boxing", s: "Atualizada", k: "saquear lootear inventário mochila", c: [
+    { n: "22", t: "Loot Boxing", k: "saquear lootear inventário mochila", c: [
       "Retirar pertences exige contexto e finalidade na cena. É proibido esvaziar inventários por oportunismo ou atacar pessoas apenas para acumular itens.",
       "Em assaltos, valem os itens protegidos do Art. 05. Apreensões policiais seguem o Art. 34."],
       ex: "Depois de render alguém, você esvazia toda a mochila sem finalidade para a história. A abordagem não libera saque indiscriminado." },
@@ -415,6 +417,8 @@ window.PARADISE = {
     { n: "32", t: "Veículos institucionais", k: "viatura emprestar", c: [
       "Viaturas e veículos de instituições são exclusivos de membros ativos, em serviço e identificados. Não ceda, registre ou disponibilize esses bens para terceiros sem vínculo com o órgão. Quem empresta e quem utiliza indevidamente podem responder pela infração."],
       ex: "Um policial empresta a viatura para um amigo sem vínculo com a corporação. Tanto a cessão quanto o uso são irregulares." },
+    { n: "32-A", t: "Invasão de batalhões", k: "invadir delegacia dp batalhão polícia", c: [
+      "É **estritamente proibido** invadir batalhões e delegacias policiais da cidade."] },
     { n: "33", t: "Fundamento e procedimento de abordagem", k: "abordar enquadro suspeita", c: [
       "Agentes precisam de flagrante, denúncia ou suspeita objetiva. Identifique-se e explique o motivo da abordagem. Não crie pretextos para prender, obter benefício ou abordar repetidamente a mesma pessoa.",
       "O reconhecimento fundamentado de um suspeito (Art. 30-D) pode justificar uma nova abordagem após a fuga. Isso não autoriza revista ou prisão automática: permanecem os requisitos do Art. 34."],
@@ -456,26 +460,32 @@ window.PARADISE = {
 
   /* ---------------------------------------------------------- */
   { id: "acoes", nome: "Ações e fugas", resumo: "Armamento, reféns, perseguições, códigos e eventos.", regras: [
-    { n: "41", t: "Início, contexto e integridade da ação", s: "Atualizada", k: "começar pista deslocamento", c: [
+    { n: "41", t: "Início, contexto e integridade da ação", k: "começar pista deslocamento", c: [
       "A ação exige motivo plausível e começa com presença física no local. Estar a caminho não dá acesso às permissões de arma ou proteção da ocorrência de destino. Deslocamentos não autorizam tratar uma abordagem de rua como parte de outra ação.",
       "Metagaming, Combat Logging e exploração de bugs continuam proibidos em qualquer confronto. O Power Gaming segue o Art. 15."],
       ex: "No caminho para uma ação blipada, você sofre uma abordagem na pista. Valem as regras de pista, e não as da ação de destino." },
-    { n: "42", t: "Armamento e calibres", s: "Atualizada", k: "fuzil pistola sub rajada calibre arma pista liberado", c: [
+    { n: "42", t: "Armamento e calibres", k: "fuzil pistola sub rajada calibre arma pista liberado", c: [
       "**Ações de pista e início de sequestros:** todos os calibres existentes na cidade estão liberados, incluindo **fuzis**, para os dois lados (polícia e criminosos), com exceção da sniper.",
       "**Ações blipadas:** prevalece o armamento previsto na tabela de roubos.",
       "**Invasões de QG:** seguem o Art. 09-C.",
+      "**Disparos de dentro de veículos:** seguem o Art. 42-C, em qualquer ação.",
       "**Sniper:** é **proibida em ações de pista**. O uso segue exclusivamente o Art. 09-D, no ilegal, e o Art. 31-A, na polícia."],
       ex: "Em uma troca de tiros na pista, os dois lados podem usar fuzil. Na Loja de Bebidas, o armamento segue a tabela: somente pistola." },
-    { n: "42-A", t: "Reanimação durante ações", s: "Atualizada", k: "adrenalina reviver médico bombeiro desmaiado", c: [
+    { n: "42-A", t: "Reanimação durante ações", k: "adrenalina reviver médico bombeiro desmaiado", c: [
       "É **estritamente proibido** reanimar um player desmaiado enquanto a ação não tiver terminado, **inclusive com o uso de adrenalina**. Médicos e bombeiros devem aguardar o encerramento da ocorrência e a liberação do perímetro.",
       "Depois do término da ação, se o player já tiver passado do tempo de adrenalina, ele deve ser levado a um hospital ou, se necessário, deve-se chamar um médico ou bombeiro."] },
     { n: "42-B", t: "Uso de armamento policial", k: "arma exclusiva", c: [
       "É estritamente proibido utilizar armas exclusivas da polícia sem autorização institucional."],
       pun: "Advertência ao jogador flagrado utilizando esse armamento." },
+    { n: "42-C", t: "Disparos de dentro de veículos", k: "atirar carro janela blindado pistola automática rajada drive by", c: [
+      "A regra vale tanto para **policiais quanto para ilegais**, independentemente da ação.",
+      ["**Veículos não blindados:** somente **pistolas não automáticas** são permitidas. É proibido utilizar pistolas automáticas, rajadas ou qualquer outro armamento.",
+       "**Veículos blindados:** é **estritamente proibido** efetuar qualquer disparo de dentro deles."]],
+      ex: "Em uma perseguição na pista, o passageiro de um carro comum pode disparar com pistola não automática. Com fuzil ou pistola de rajada, precisa estar fora do veículo." },
     { n: "43", t: "Participantes nas ações de rua", k: "cinco sete reforço limite", c: [
       "Ações de rua admitem até **cinco criminosos** e **sete policiais** na resposta inicial. Reforços dependem da confirmação de maior gravidade, como troca de tiros ou reféns. Roubos tabelados seguem o quadro específico."],
       ex: "Cinco criminosos participam de uma ação de rua. Um sexto amigo não pode entrar como apoio para ampliar o grupo." },
-    { n: "44", t: "Reféns e negociação em ações", s: "Atualizada", k: "exigência refém dinheiro helicóptero fuga limpa", c: [
+    { n: "44", t: "Reféns e negociação em ações", k: "exigência refém dinheiro helicóptero fuga limpa", c: [
       ["**1 refém = 1 exigência.**",
        "Respeite o limite de reféns de cada ação.",
        "Reféns de ação **não podem, em hipótese alguma, ser trocados por dinheiro**. O pedido de resgate existe somente no sequestro de alta patente (Art. 06).",
@@ -486,18 +496,18 @@ window.PARADISE = {
     { n: "45", t: "Incidentes técnicos com refém", k: "npc bug animal caiu", c: [
       "Bug, ataque de NPC ou animal e desconexão involuntária do refém não autorizam iniciar tiros. Retome a negociação do ponto em que parou, preservando as condições das partes."],
       ex: "Um NPC ataca o refém durante a negociação. As partes retomam a conversa; o incidente não serve de pretexto para começar o tiroteio." },
-    { n: "46", t: "Perseguições, ratão e bloqueios", s: "Atualizada", k: "ratao pit bater viatura fuga rampa bloqueio pneu", c: [
+    { n: "46", t: "Perseguições, ratão e bloqueios", k: "ratao pit bater viatura fuga rampa bloqueio pneu", c: [
       "**O “ratão” é proibido em fugas.** Consiste em bater a viatura ou o carro no veículo de outro player para causar acidente ou fatalidade. A proibição vale para a polícia e para os suspeitos, assim como o PIT e qualquer contato deliberado para desestabilizar ou rodar outro veículo.",
       "Rampas, saltos e demais manobras seguem o Power Gaming moderado do Art. 15. Continuam proibidos bugs, atravessar texturas, atropelamentos intencionais e o uso de zonas safe para interromper a fuga.",
       "A perseguição deve ter motivo e continuidade dentro do RP e respeitar os limites de participantes e armamento. Quando o veículo estiver com dano crítico e todos os pneus estourados, a polícia pode fazer bloqueio e encaminhar o encerramento. A situação pode evoluir para rendição ou fuga a pé."],
       ex: "Usar uma rampa para despistar viaturas é permitido. Jogar a viatura contra a moto do suspeito para derrubá-lo é ratão e é proibido." },
-    { n: "46-A", t: "Desce e quebra", s: "Nova", k: "voz assalto justificativa motivação", c: [
+    { n: "46-A", t: "Desce e quebra", k: "voz assalto justificativa motivação", c: [
       "Toda ação de desce e quebra **precisa de uma justificativa**, como voz de assalto, tentativa de sequestro ou situação semelhante. É proibido realizar essa ação sem uma motivação clara."] },
     { n: "47", t: "Continuidade e encerramento da fuga", k: "perder visual estrela placa rastreamento", c: [
       "A fuga exige continuidade lógica dentro do RP. O acompanhamento policial deve ter fundamento coerente na cena, com contato visual ou informações obtidas legitimamente durante a ocorrência. Não existe encerramento automático baseado no nível de estrelas do jogo.",
       "Perder o contato com o suspeito não autoriza inventar rastreamento ou circular sem fundamento para reencontrá-lo. Encerrada a ocorrência, placa ou modelo do veículo, isoladamente, não autorizam reabrir a mesma perseguição. O reconhecimento fundamentado do suspeito pode justificar nova abordagem, conforme o Art. 30-D.",
       "Permanecem as regras de memória e de encerramento definitivo das ações blipadas (Art. 56)."] },
-    { n: "48", t: "Códigos 3 e 5 em fugas", s: "Atualizada", k: "codigo três cinco 15 minutos pneu capotar moto tiro disparo", c: [
+    { n: "48", t: "Códigos 3 e 5 em fugas", k: "codigo três cinco 15 minutos pneu capotar moto tiro disparo", c: [
       "**Código 3** (disparos direcionados aos pneus): poderá ser aplicado **após 15 minutos** de perseguição efetiva, ou antes disso caso o suspeito capote o veículo ou caia da motocicleta durante a fuga.",
       "**Código 5** (confronto armado): **somente em caso de risco**.",
       "O prazo é contado a partir do início efetivo da perseguição, e não do acionamento da ocorrência. Em ambos os códigos, respeite a proporcionalidade, a rendição e a segurança de terceiros (Art. 36)."],
@@ -526,27 +536,32 @@ window.PARADISE = {
       "Depois do início, respeite o espaço definido para a ocorrência. Quando a tabela permitir participantes externos, isso depende da negociação. Quem não participa deve permanecer fora da área isolada e cumprir as ordens de afastamento dos policiais.",
       "Quem entrar ou permanecer no perímetro após ordem clara de saída poderá ser retirado mediante uso progressivo e proporcional da força. A desobediência, por si só, não autoriza disparos. Ações iniciadas fora do perímetro podem ser tratadas como ação de rua."],
       ex: "Em um roubo de perímetro interno, um atirador na rua não pode atuar como se estivesse dentro da ação." },
-    { n: "54", t: "Roubos, contingente e infrações", s: "Atualizada", k: "quantidade criminosos fleeca viaturas refém reduz", c: [
+    { n: "54", t: "Roubos, contingente e infrações", k: "quantidade criminosos fleeca viaturas refém reduz", c: [
       "Informe corretamente quantos criminosos participam. O contingente fixo da tabela deve estar presente desde o início e durante a ação. Baixas em combate não invalidam uma ocorrência iniciada corretamente; sair para burlar o contingente fixo, sim.",
+      "**Ammu-Nation:** mínimo de **2** e máximo de **3 criminosos**. A polícia deve ter sempre **1 integrante a mais** que os criminosos. Contingentes permitidos:",
+      ["2 criminosos × 3 policiais;", "3 criminosos × 4 policiais."],
       "Açougue, Joalheria, Banco Paleto, Banco Central e Nióbio devem aguardar o contingente policial fixo antes da fuga com o produto do roubo, observando o Art. 50.",
       "Nos roubos que admitem reféns, cada refém reduz um policial da composição. No Fleeca, de fuga rápida e sem fase de negociação, o limite policial é contado por viaturas: duas a mais que os veículos dos criminosos, sem redução por refém.",
       "As exigências por reféns seguem o Art. 44. Reféns não alteram automaticamente armas ou perímetro."],
       ex: "No Banco Central, o contingente fixo precisa estar presente desde o início. Não é permitido começar com menos e chamar os demais só depois.",
       pun: "Informar quantidade falsa, exceder o limite, usar arma irregular, quebrar perímetro ou descumprir a negociação pode gerar punição administrativa." },
-    { n: "55", t: "Composição de veículos na fuga", k: "carros motos helicóptero viaturas", c: [
-      "O limite é de **quatro carros** ou **três carros e duas motos**. A composição deve respeitar o formato combinado, sem trocas para ampliar artificialmente o grupo. A polícia dispõe de dois veículos a mais que os criminosos, podendo substituir uma viatura por duas motos e somar um helicóptero."],
-      ex: "Com três carros e duas motos dos criminosos, a composição prevista é de cinco viaturas e duas motos, podendo haver helicóptero." },
+    { n: "55", t: "Composição de veículos e acompanhamento policial", k: "carros motos helicóptero viaturas vtr unidade três perseguição", c: [
+      "**Criminosos:** o limite é de **quatro carros** ou **três carros e duas motos**. A composição deve respeitar o formato combinado, sem trocas para ampliar artificialmente o grupo.",
+      "**Polícia:** durante acompanhamentos e perseguições, é permitido o máximo de **3 unidades policiais simultâneas**. Cada VTR, motocicleta ou helicóptero equivale a **1 unidade**. Composições permitidas:",
+      ["3 VTRs;", "2 VTRs + 1 motocicleta;", "2 VTRs + 1 helicóptero;", "1 VTR + 1 motocicleta + 1 helicóptero."],
+      "É proibido ultrapassar o limite de 3 unidades simultâneas. A ação do Fleeca mantém o contingente específico previsto na tabela (Art. 54)."],
+      ex: "Com 2 VTRs e 1 helicóptero no acompanhamento, uma terceira VTR não pode entrar enquanto uma das unidades não sair." },
     { n: "56", t: "Encerramento do confronto em ação blipada", k: "resultado vitória reforço", c: [
       "Nas ações blipadas com confronto no local, a ocorrência termina com a definição do resultado dentro da própria ação. Se os criminosos vencerem, poderão sair com o produto do roubo. Se a polícia vencer, seguem os procedimentos de atendimento e prisão cabíveis.",
       "A saída após a vitória não transforma a ocorrência em ação de rua nem autoriza perseguição, novos reforços ou outro confronto para reverter o resultado. É proibida a intervenção de membros externos à composição da ação. Participantes externos acordados antes do confronto integram a composição original.",
       "O Fleeca mantém sua modalidade específica de fuga rápida. Nas ações de rua, valem as regras dos Arts. 43 e 55."],
       ex: "No Banco Central, os criminosos venceram e saíram com o dinheiro. Outro grupo de policiais não pode iniciar uma nova ação na pista para reverter esse resultado." },
-    { n: "57", t: "Helicrash", s: "Nova", k: "evento helicóptero revistar aliança loot", c: [
+    { n: "57", t: "Helicrash", k: "evento helicóptero revistar aliança loot", c: [
       ["Depois do evento, **é proibido revistar** qualquer player que tenha morrido no local.",
        "Ao fim da ação, use o bom senso e **preste socorro** a quem estiver desmaiado. Não deixe ninguém ter que desistir: seja gentil.",
        "**Alianças entre facções não são permitidas.** Cada facção disputa o prêmio por conta própria."]],
       pun: "A facção que participar do evento em aliança estará sujeita a punição." },
-    { n: "58", t: "Dominação", s: "Nova", k: "evento território revistar aliança", c: [
+    { n: "58", t: "Dominação", k: "evento território revistar aliança", c: [
       ["Depois do evento, **é proibido revistar** qualquer player que tenha morrido no local.",
        "Ao fim da ação, use o bom senso e **preste socorro** a quem estiver desmaiado. Não deixe ninguém ter que desistir: seja gentil.",
        "**Alianças entre facções não são permitidas.** Cada facção disputa o prêmio por conta própria."]],
@@ -556,7 +571,7 @@ window.PARADISE = {
   /* ---------------------------------------------------------- */
   { id: "roubos", nome: "Tabela de roubos", resumo: "Contingentes, armas, itens e recompensas de cada ação blipada.", tabela: true, regras: [
     { id: "roubos-leitura", t: "Como ler a tabela", k: "timeout limite reinício perímetro interno negociável", c: [[
-      "**Contingentes fixos:** use os totais indicados. Cada refém reduz um policial nas ações que admitem reféns. No Fleeca, são exatamente duas viaturas a mais que os veículos dos criminosos, e reféns não reduzem viaturas.",
+      "**Contingentes fixos:** use os totais indicados. A exceção é a Ammu-Nation, que admite 2 ou 3 criminosos, sempre com 1 policial a mais (Art. 54). Cada refém reduz um policial nas ações que admitem reféns. No Fleeca, são exatamente duas viaturas a mais que os veículos dos criminosos, e reféns não reduzem viaturas.",
       "**Intervalo:** é o tempo entre roubos e não substitui a espera de cinco minutos pela polícia (Art. 50). “Por reinício” é o limite de realizações em cada reinício do servidor. No Porto LS Naval, as 6 horas e o limite de 1 por reinício são cumulativos. O alcance do intervalo segue a configuração oficial de cada roubo, e não é permitido trocar participantes para burlar um bloqueio do sistema.",
       "**Perímetro interno:** a ação acontece dentro do local. **Negociável:** participantes externos dependem de acordo e integram a composição original. **Regra geral:** segue as regras gerais e a orientação oficial da administração enquanto não houver delimitação publicada.",
       "**Armamento:** PT é pistola; sub é submetralhadora; a pistola de rajada, incluindo a Glock de rajada, é considerada sub. No Fleeca, “fuga rápida” não é categoria de arma nem autoriza armamento pesado."]] }
@@ -591,9 +606,16 @@ window.PARADISE = {
     ["Revenge Kill", "Voltar ao confronto em que foi abatido para se vingar."],
     ["Sub", "Submetralhadora. Inclui a pistola de rajada."],
     ["VDM", "Usar o veículo como arma, atropelando ou batendo de propósito."],
+    ["VTR", "Viatura policial."],
     ["Zona safe", "Área protegida, onde não pode haver assalto, agressão ou disparo."]] },
 
-  { id: "mudancas", nome: "O que mudou", resumo: "Diferenças em relação à versão anterior do regulamento.", regras: [], mudancas: [
+  { id: "mudancas", nome: "O que mudou", resumo: "Histórico de alterações do regulamento, da mais recente para a mais antiga.", regras: [], mudancas: [
+    ["", "29/12/2026"],
+    ["art-32-a", "Invasão de batalhões", "É proibido invadir batalhões e delegacias."],
+    ["art-42-c", "Disparos de dentro de veículos", "Somente pistola não automática em veículos não blindados. Em blindados, nenhum disparo. Vale para polícia e ilegais."],
+    ["art-54", "Ammu-Nation", "2 ou 3 criminosos, sempre com 1 policial a mais. Antes, eram fixos 3 criminosos e 4 policiais."],
+    ["art-55", "Acompanhamento policial", "Máximo de 3 unidades policiais simultâneas. Antes, a polícia podia ter dois veículos a mais que os criminosos, além do helicóptero."],
+    ["", "21/12/2026"],
     ["chat-condutas", "Chat geral", "Lista de condutas proibidas, com advertência e possibilidade de banimento permanente. Substitui o silenciamento de 24 horas."],
     ["art-05", "Assaltos", "Todos os calibres liberados, exceto sniper. Players em serviço legal não podem ser assaltados. Celular, comidas, bebidas e itens de farm ficam protegidos."],
     ["art-06", "Sequestro", "Permitido contra qualquer player. Resgate em dinheiro só para alta patente, até R$ 250.000 em dinheiro limpo, com limite de 1 por dia para cada facção, no lugar do intervalo de 48 horas."],
@@ -602,10 +624,10 @@ window.PARADISE = {
     ["art-42-a", "Reanimação", "A proibição durante a ação agora inclui expressamente a adrenalina."],
     ["art-44", "Reféns", "1 refém vale 1 exigência, nunca dinheiro. A polícia pode negar o que fugir da realidade da corporação."],
     ["art-46", "Ratão", "Definição formal da prática, proibida para os dois lados."],
-    ["art-46-a", "Desce e quebra", "Regra nova: exige justificativa clara."],
+    ["art-46-a", "Desce e quebra", "Exige justificativa clara."],
     ["art-48", "Códigos 3 e 5", "Código 3 após 15 minutos (antes, 7), ou em caso de capotamento ou queda da moto. Código 5 somente em caso de risco (antes, também após 12 minutos ou roubo de viatura)."],
-    ["art-57", "Helicrash", "Regra nova: sem revista, com socorro ao fim e sem alianças."],
-    ["art-58", "Dominação", "Regra nova: sem revista, com socorro ao fim e sem alianças."]] }
+    ["art-57", "Helicrash", "Sem revista, com socorro ao fim e sem alianças."],
+    ["art-58", "Dominação", "Sem revista, com socorro ao fim e sem alianças."]] }
   ],
 
   /* Ação, criminosos, polícia, armamento, reféns, item, recompensa, intervalo, perímetro */
@@ -614,7 +636,7 @@ window.PARADISE = {
     ["Loja de Departamento / Lojinha", "4", "5", "Pistola", "Não", "2 pendrives", "R$ 75–95 mil sujo", "30 min", "Interno"],
     ["Loja de Bebidas", "4", "5", "Pistola", "Não", "2 pendrives", "R$ 18–24 mil sujo", "30 min", "Interno"],
     ["Digital Den", "3", "4", "Pistola", "Não", "2 pendrives", "R$ 80–100 mil sujo", "45 min", "Regra geral"],
-    ["Ammu-Nation", "3", "4", "Pistola", "Não", "3 pendrives", "R$ 90–120 mil sujo", "30 min", "Interno"],
+    ["Ammu-Nation", "2 ou 3", "3 ou 4 (1 a mais)", "Pistola", "Não", "3 pendrives", "R$ 90–120 mil sujo", "30 min", "Interno"],
     ["Ferro-velho", "6", "8", "Pistola, sub ou rajada", "Não", "3 pendrives", "R$ 130–160 mil sujo + materiais", "2 horas", "Regra geral"],
     ["Concessionária", "5", "7", "Pistola, sub ou rajada", "Não", "1 flipper", "R$ 390–500 mil sujo", "3 horas", "Regra geral"],
     ["Fleeca", "8", "2 viaturas a mais", "Fuga rápida (ver leitura)", "Até 1", "3 bombas avançadas", "R$ 340–450 mil sujo", "2 por reinício", "Fuga"],
@@ -673,7 +695,12 @@ const IMG={
     if (c.punicoes) h += linhas(P.capitulos.flatMap(k => k.regras).filter(r => r.pun)
       .map(r => [`<a href="#${idDe(r)}">${r.n ? r.n + " · " : ""}${esc(r.t)}</a>`, rico(r.pun)]));
     if (c.termos) h += linhas(c.termos.map(([a, b]) => [esc(a), esc(b)]));
-    if (c.mudancas) h += linhas(c.mudancas.map(([id, a, b]) => [`<a href="#${id}">${esc(a)}</a>`, esc(b)]));
+    if (c.mudancas) {
+      // Linha sem id é a data que abre um grupo de alterações
+      const grupos = [];
+      for (const [id, a, b] of c.mudancas) id ? grupos.at(-1)[1].push([`<a href="#${id}">${esc(a)}</a>`, esc(b)]) : grupos.push([a, []]);
+      h += grupos.map(([data, ls]) => `<h3 class="data">Atualização de ${data}</h3>${linhas(ls)}`).join("");
+    }
     return h + c.regras.map(regra).join("");
   };
 
